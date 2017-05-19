@@ -1,9 +1,9 @@
 ## User Profile Page
-You can view your profile page, Simply click on your name at the top right corner then click "Profile". 
+You can view your profile page, Simply click on your name at the top right corner then click "Profile". You'll find six tabs which are the following:
+
 
 ![](http://i.imgur.com/s4DfvPX.png)
 
-You'll find six tabs which are the following:
 
 ### Profile Tab
 Where you can find information about yourself as follows:
