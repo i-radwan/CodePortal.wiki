@@ -9,7 +9,7 @@ To view all posts (ordered by the most recent), Simply click at "Blogs" tab at t
 ![](http://i.imgur.com/lPFpPSZ.png) 
 
 ## View A Single Post
-To view a single post, Simply click at the desired post title, you will find the full post where you can add comment or reply to other comments.
+To view a single post, Simply click at the desired post title, you will find the full post where you can add comments or reply to other comments.
 ![](http://i.imgur.com/07xCMcL.png)
 You can up or down vote posts and comments 
 ![](http://i.imgur.com/LZuM9et.png)
