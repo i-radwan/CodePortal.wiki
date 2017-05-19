@@ -1,7 +1,7 @@
 ## Sections:
 * View recent posts.
 * View single post.
-* Add a new post
+* Add a new post.
 * Edit/Delete a post.
 
 ## View Recent Posts
