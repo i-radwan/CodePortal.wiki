@@ -2,3 +2,4 @@ Welcome to Code Portal user manual. Here you can find all information about how 
 
 * [[Contests | Contests ]]
 * [[Groups | Groups ]]
+* [[Blogs | Blogs ]]
