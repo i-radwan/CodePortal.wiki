@@ -1,7 +1,7 @@
 ## Sections:
-* View Contest
-* Add Contest
-* Edit Contest
+* View Contest.
+* Add Contest.
+* Edit Contest.
 
 ## View Contests:
 Simply, click on Contests tab at the top left. What you see is a list of contests (in the picture there is only one contest). Contests are categorized into past, upcoming and running contests.
