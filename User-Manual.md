@@ -1,3 +1,3 @@
 Welcome to Code Portal user manual. Here you can find all information about how to use your beloved website.
 
-* [[Contests | Contests ]].
+* [[Contests | Contests ]]
