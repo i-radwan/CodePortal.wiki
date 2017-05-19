@@ -14,3 +14,9 @@ You can see all your submissions classified into un-solved and solved problems w
 You can see there all your own contests, the ones you participated in and the contests you are one of their admins.
 
 ### Groups Tab 
+You can see there all groups you joined, your own groups and the groups you are one of their admins.
+
+### Teams Tab 
+
+### Blogs Tab
+You are redirected to all your posts in Blogs.
