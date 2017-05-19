@@ -1,4 +1,3 @@
-## User Profile Page
 You can view your profile page, Simply click on your name at the top right corner then click "Profile". You'll find six tabs which are the following:
 
 
