@@ -8,20 +8,20 @@ Simply, click on Contests tab at the top left. What you see is a list of contest
 
 ![](http://i.imgur.com/uJoQYwd.png)
 
-When you click at any contest you are redirected to the contest page where it carries all information about a contest, you can see its problems, standings (if applicable), status, participants and questions asked (if applicable). if you are a registered user you can join a contest.
+When you click at any contest you are redirected to the contest page where it carries all information about a contest, you can see its problems, standings (if applicable), status, participants, and questions asked (if applicable). if you are a registered user you can join a contest.
 
 ![](http://i.imgur.com/MX72ZwV.png)
 
 ## Add Contest
 
-To add contest, simply click on "New" at the top right corner. Then you are directed to add page where you can add information about the new contest:
+To add contest, simply click on "New" at the top right corner. Then you are directed to the add page where you can add information about the new contest:
 ```
 * The Name of the contest.
 * The contest time.
 * The duration.
 * Whether it's private or public
 * A list of organizers.
-* Finally, a list of problems. You can apply filters to get certain problems with different tags, scope and difficulty, etc.
+* Finally, a list of problems. You can apply filters to get certain problems with different tags, scope, and difficulty, etc.
 ```
 ![](http://i.imgur.com/RYycU4C.png)
 ![](http://i.imgur.com/997nAjR.png)
